@@ -1,0 +1,14 @@
+services:
+  pennair:
+    build: .
+    image: pennair_detect_ros:humble
+    # If you're on Apple Silicon and hit arch issues, uncomment:
+    # platform: linux/amd64
+    environment:
+      - RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+    volumes:
+      - ./data:/data:ro
+    command: >
+      ros2 launch pennair_detect_ros detector_pipeline.launch.py
+      video_path:=/data/PennAirDynamicHard.mp4
+      scale:=0.5
