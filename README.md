@@ -147,20 +147,6 @@ ros2 launch pennair_detect_ros pennair_launch.py
 source /opt/ros/humble/setup.bash
 source install/setup.bash
 
-ros2 node list
-# expect:
-#  /vid_pub
-#  /detector
-
-ros2 topic list
-# expect:
-/camera/camera_info
-/camera/image_raw
-/camera/detections_image
-/camera/detections
-/parameter_events
-/rosout
-
 # peek one message from each:
 ros2 topic echo /camera/camera_info --once
 ros2 topic echo /camera/detections --once
