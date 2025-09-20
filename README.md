@@ -177,7 +177,6 @@ source /opt/ros/humble/setup.bash
 source install/setup.bash
 ros2 run pennair_detect_ros video_node --ros-args -p video_path:=/ws/data/PennAirDynamicHard.mp4 -p scale:=0.5 -p frame_rate:=30.0 -p fx:=2564.3186869 -p fy:=2569.70273111 -p cx:=0.0 -p cy:=0.0
 
-
 Terminal B (detector):
 
 source /opt/ros/humble/setup.bash
@@ -187,3 +186,4 @@ ros2 run pennair_detect_ros detect_node --ros-args \
   -p out_image_topic:=/camera/detections_image \
   -p centers_topic:=/camera/detections \
   -p min_area:=600
+  
