@@ -1,0 +1,41 @@
+# media / assets / datasets
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.m4v
+*.mts
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.tif
+*.tiff
+*.svg
+*.ico
+*.pdf
+*.heic
+*.webp
+
+# archives / big blobs
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# build + installs + logs + caches
+build/
+install/
+log/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+.venv/
+.env/
